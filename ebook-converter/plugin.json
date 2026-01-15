@@ -1,0 +1,18 @@
+{
+  "preload": "preload.js",
+  "main": "index.html",
+  "logo": "logo.png",
+  "features": [
+    {
+      "code": "ebook",
+      "explain": "电子书转TXT工具",
+      "cmds": ["ebook", "电子书"],
+      "platform": ["win32", "darwin", "linux"]
+    }
+  ],
+  "settings": {
+    "height": 600,
+    "width": 1100,
+    "resizable": true
+  }
+}
